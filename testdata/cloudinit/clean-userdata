@@ -1,0 +1,6 @@
+#!/bin/bash
+# Clean cloud-init user-data script
+apt-get update
+apt-get install -y nginx
+systemctl start nginx
+echo "provisioned" > /var/log/provision.log

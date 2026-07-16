@@ -1,0 +1,5 @@
+{
+  "hosts": ["unix:///var/run/docker.sock", "tcp://0.0.0.0:2375"],
+  "insecure-registries": ["registry.evil.example:5000", "10.0.0.5:5000"],
+  "live-restore": true
+}
